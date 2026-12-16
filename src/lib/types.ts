@@ -1,0 +1,42 @@
+export type Proficiency = "Beginner" | "Intermediate" | "Advanced" | "Expert";
+export type Evidence =
+  "Self-reported" | "Peer-endorsed" | "Evidence-backed" | "Certificate-backed";
+export type Developer = {
+  id: string;
+  username: string;
+  name: string;
+  headline: string;
+  bio: string;
+  roles: string[];
+  skills: { name: string; level: Proficiency; evidence: Evidence }[];
+  interests: string[];
+  goals: string[];
+  availability: string;
+  hoursPerWeek: number;
+  timezone: string;
+  utcOffset: number;
+  location: string;
+  experience: number;
+  workingStyle: string;
+  openToWork: boolean;
+  github?: string;
+  portfolio?: string;
+  avatarUrl?: string;
+  bannerUrl?: string;
+  discoverable?: boolean;
+  githubRepos?: { name: string; fullName: string; owner: string; description: string | null; htmlUrl: string; defaultBranch: string; private: boolean }[];
+  githubFiles?: { name: string; path: string; type: string; size: number | null; downloadUrl: string | null; htmlUrl: string }[];
+};
+export type ProjectPreview = {
+  id: string;
+  name: string;
+  description: string;
+  category: string;
+  stack: string[];
+  status: string;
+  roles: string[];
+  members: number;
+  capacity: number;
+  color: string;
+  symbol: string;
+};

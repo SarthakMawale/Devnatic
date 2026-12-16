@@ -1,0 +1,7 @@
+import type { Developer } from "./types";
+export const roleOptions = ["Frontend Developer", "Backend Developer", "Full Stack Developer", "AI/ML Engineer", "Vibe Coder", "UI/UX Designer", "Game Developer", "Freelancer", "Startup Founder", "Open Source Contributor", "Student / Beginner"];
+export const skillOptions = ["React", "TypeScript", "Next.js", "JavaScript", "Python", "Node.js", "PostgreSQL", "Figma", "CSS", "Tailwind", "Go", "Rust", "Docker", "FastAPI", "PyTorch", "Supabase", "Cursor", "Claude Code", "Lovable", "Replit", "Flutter", "Swift", "Git"];
+export const interestOptions = ["Web development", "Mobile development", "Artificial intelligence", "SaaS", "Automation", "Open source", "Game development", "Blockchain", "Design", "Startups"];
+export const goalOptions = ["Find coding partners", "Find co-founders", "Join projects", "Start projects", "Find mentors", "Contribute to open source", "Find freelance opportunities", "Build a startup"];
+export const availabilityOptions = ["Available now", "Part-time", "Full-time", "Weekends only", "Not currently available"];
+export function newProfile(identity: { id: string; name: string; image?: string | null }): Developer { return { id: identity.id, username: "", name: identity.name, headline: "", bio: "", roles: [], skills: [], interests: [], goals: [], availability: "Not currently available", hoursPerWeek: 0, timezone: "UTC", utcOffset: 0, location: "", experience: 0, workingStyle: "Async-first", openToWork: false, avatarUrl: identity.image || undefined }; }

@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  outputFileTracingIncludes: { "/*": ["./certs/supabase-ca.crt"] },
   turbopack: {
     rules: {
       "*.css": {
