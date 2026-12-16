@@ -1889,12 +1889,11 @@ body:has(.workspace) {
   display: flex;
   flex-direction: column;
   gap: 20px;
-  transition: border-color .2s ease, transform .2s ease;
+  transition: none;
 }
 
 .match-card:hover {
   border-color: rgba(160,130,255,.35);
-  transform: translateY(-3px);
 }
 
 .match-card-top {
