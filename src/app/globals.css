@@ -1910,6 +1910,16 @@ body:has(.workspace) {
   min-width: 0;
 }
 
+.match-card-identity > .avatar {
+  display: block;
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
 .match-card-identity h3 {
   margin: 0;
   font-size: 17px;
