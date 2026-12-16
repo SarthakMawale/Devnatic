@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DEVNATIC
 
 A developer networking and collaboration app built with Next.js App Router, React, TypeScript, PostgreSQL, Prisma 7, Better Auth, and Resend. The interface keeps a dark editorial style. Member content comes from PostgreSQL; empty or unavailable services show explicit states.
@@ -96,3 +97,6 @@ npm run build
 ```
 
 Unit tests cover profile validation, time zone and matching behavior, request origin checks, JSON size limits, and rate limiting. `db:check-auth` verifies database-generated UUIDs for all four auth models in a rolled-back transaction. Restart the dev server after regenerating Prisma following schema changes; hot reload can retain an old client. Database migrations and live OAuth/email flows require external services and credentials. Rate limits currently use bounded process memory; deploy a shared limiter before running multiple app instances. Publish deployment-specific operating terms, privacy contacts, and moderation procedures before opening registration to the public.
+=======
+# Devnatic
+>>>>>>> cd38d9ee7f49f69d2106c3f164bc31a170bb253b
