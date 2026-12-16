@@ -1276,8 +1276,8 @@ html.lenis body {
 
 .workspace-nav-label {
   padding: 18px 12px 10px;
-  color: #5f596c;
-  font: 8px var(--font-geist-mono);
+  color: #838383;
+  font: 18px var(--font-geist-mono);
   letter-spacing: 1.4px;
 }
 
@@ -1288,21 +1288,21 @@ html.lenis body {
 .workspace-nav a {
   min-height: 42px;
   padding: 10px 12px;
-  font-size: 12px;
+  font-size: 14px;
   gap: 11px;
-  color: #8b8499;
+  color: #b6b6b6;
   border-radius: 7px;
 }
 
 .workspace-nav a.active {
-  color: #c3b2f1;
+  color: #c2c2c2;
   background: #a182ed13;
 }
 
 .workspace-nav a svg {
   width: 17px;
   height: 17px;
-  color: #706780;
+  color: #c2c2c2;
 }
 
 .workspace-nav a.active svg {
@@ -1389,10 +1389,10 @@ html.lenis body {
 }
 
 .workspace-page-heading h1 {
-  margin-block: 10px 8px;
-  font-size: 32px;
+  margin-block: 11px 9px;
+  font-size: 62px;
   letter-spacing: -1.2px;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .workspace-page-heading p {
@@ -3127,7 +3127,7 @@ html.lenis body {
   }
 
   .workspace-page-heading .section-kicker {
-    font-size: 7px;
+    font-size: 10px;
   }
 
   .workspace-page-heading>.button {
