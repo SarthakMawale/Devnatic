@@ -11,6 +11,6 @@ export function Logo({ small = false }: { small?: boolean }) {
 }
 export function Avatar({ name = "", src, size = 44, className = "" }: { name?: string; src?: string; size?: number; className?: string }) {
   const initials = name.trim().split(/\s+/).slice(0, 2).map((part) => part[0]?.toUpperCase()).join("") || "?";
-  if (src && (/^https:\/\//i.test(src) || (src.startsWith("/") && !src.startsWith("//")))) return <svg className={`avatar ${className}`} width={size} height={size} viewBox="0 0 80 80" role="img" aria-label={`${name || "Member"} profile image`} style={{ borderRadius: "50%", overflow: "hidden" }}><image href={src} width="80" height="80" preserveAspectRatio="xMidYMid slice"/></svg>;
+  if (src && (/^https:\/\//i.test(src) || (src.startsWith("/") && !src.startsWith("//")))) return <svg className={`avatar ${className}`} width={size} height={size} viewBox="0 0 80 80" role="img" aria-label={`${name || "Member"} profile image`} style={{ display: "block", flex: "0 0 auto", width: size, height: size, aspectRatio: "1 / 1", borderRadius: "50%", overflow: "hidden", clipPath: "circle(50%)" }}><image href={src} x="0" y="0" width="80" height="80" preserveAspectRatio="xMidYMid slice"/></svg>;
   return <span className={`avatar avatar-initials ${className}`} role="img" aria-label={`${name || "Member"} profile initials`} style={{ width: size, height: size, fontSize: Math.max(11, Math.round(size * .32)) }}>{initials}</span>;
 }
