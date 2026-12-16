@@ -4610,15 +4610,20 @@ body:has(.onboarding-page) {
 }
 
 
-/* Profile cover uses a consistent 16:9 (960 × 540) frame. */
+/* Compact Discord-style profile banner: wide, shallow cover above the profile details. */
 .workspace .profile-cover {
   position: relative;
   width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
+  height: clamp(135px, 17vw, 175px);
+  aspect-ratio: auto;
   overflow: visible;
   background-position: center;
   background-size: cover;
+}
+@media (max-width: 760px) {
+  .workspace .profile-cover {
+    height: 135px;
+  }
 }
 .workspace .profile-cover-custom {
   background-position: center;
