@@ -4608,3 +4608,83 @@ body:has(.onboarding-page) {
     font-size: 10px;
   }
 }
+
+
+/* Profile cover uses a consistent 16:9 (960 × 540) frame. */
+.workspace .profile-cover {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  overflow: visible;
+  background-position: center;
+  background-size: cover;
+}
+.workspace .profile-cover-custom {
+  background-position: center;
+  background-size: cover;
+}
+
+/* Compact image actions: keep remove/upload inside a small options menu. */
+.profile-media-menu-wrap {
+  position: relative;
+  display: inline-flex;
+}
+.profile-media-menu-trigger {
+  display: inline-grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid #d8c8ef2b;
+  border-radius: 50%;
+  background: #111015e8;
+  color: #e9e2f2;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+}
+.profile-media-control-compact .profile-media-menu-trigger {
+  width: 29px;
+  height: 29px;
+}
+.profile-media-menu-trigger:hover:not(:disabled) {
+  border-color: #c6a8ed80;
+  background: #292232ee;
+}
+.profile-media-menu-trigger:disabled {
+  opacity: .58;
+  cursor: progress;
+}
+.profile-media-menu {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 7px);
+  right: 0;
+  display: grid;
+  min-width: 166px;
+  padding: 5px;
+  border: 1px solid #d8c8ef30;
+  border-radius: 10px;
+  background: #17141d;
+  box-shadow: 0 12px 32px #0008;
+}
+.profile-media-menu button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 9px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #e9e2f2;
+  font: inherit;
+  font-size: 11px;
+  text-align: left;
+  cursor: pointer;
+}
+.profile-media-menu button:hover {
+  background: #ffffff0d;
+}
+.profile-media-menu .profile-media-menu-danger {
+  color: #e6b6bd;
+}
